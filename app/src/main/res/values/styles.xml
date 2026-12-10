@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Sofarr" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#0B1019</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#87E4BD</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

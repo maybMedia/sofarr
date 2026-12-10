@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <instrumentation android:name=".preview.SettingsCheckInstrumentation" android:targetPackage="dev.sofarr.tv" android:label="Sofarr update validation" />
+    <application>
+        <activity android:name=".preview.PreviewActivity" android:exported="true" android:label="Sofarr preview" />
+    </application>
+</manifest>
